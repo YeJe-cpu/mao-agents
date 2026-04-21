@@ -1,0 +1,9 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0">
+    <channel>
+        <title>Mao Agents</title>
+        <link>https://github.com/your-account/mao-agents</link>
+        <description>Mao Agents update feed placeholder. Sparkle auto-update is currently disabled for public releases.</description>
+        <language>en</language>
+    </channel>
+</rss>
